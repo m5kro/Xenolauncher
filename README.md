@@ -1,3 +1,8 @@
+#No longer being maintained
+I've been maintaining this project on an old 2019 macbook pro, and as Apple deprecates support for x86_64, there is no point for me to continue this project (I've also switched to Linux and use a different laptop). Thank you all for the support you have given Xenolauncher, it will stay archived in case anyone would like to fork it. <br>
+<br>
+-m5kro
+
 
 <img src="https://raw.githubusercontent.com/m5kro/Xenolauncher/main/Xenolauncher.png" width="258"/></img>
 # Xenolauncher
